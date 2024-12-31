@@ -4,7 +4,7 @@
 
 ## What is DevOps?
 
-DevOps is more than just a methodology; it's a cultural shift that emphasizes collaboration, communication, and integration between development (Dev) and operations (Ops) teams. It aims to streamline the software delivery process by fostering a mindset of shared responsibility, automation, and continuous improvement.
+DevOps is more than just a methodology; it's a cultural shift that emphasizes collaboration, communication, and integration between development (Dev), operations (Ops), Security, Compliance, Business, etc. It aims to streamline the software delivery process by fostering a mindset of shared responsibility, automation, and continuous improvement.
 
 ---
 

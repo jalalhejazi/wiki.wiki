@@ -4,15 +4,15 @@
 
 ## What is DevOps?
 
-DevOps is more than just a methodology; it's a cultural shift that emphasizes collaboration, communication, and integration between development (Dev), operations (Ops), Security, Compliance, Business, etc. It aims to streamline the software delivery process by fostering a mindset of shared responsibility, automation, and continuous improvement.
+DevOps is more than just a methodology; it's a cultural shift that emphasizes collaboration, communication, and integration between development (Dev) and operations (Ops) teams. It aims to streamline the software delivery process by fostering a mindset of shared responsibility, automation, and continuous improvement.
 
 ---
 
 ## Key Principles of the DevOps Mindset
 
 1. **Collaboration and Ownership**
-   - Developers and operations teams work together throughout the software lifecycle.
-   - Shared accountability for the delivery and maintenance of applications.
+   - (Collaboration) Developers and operations teams work together throughout the software lifecycle.
+   - (Ownership) Shared accountability for the delivery and maintenance of applications.
 
 2. **Continuous Integration and Delivery (CI/CD)**
    - Automate code integration, testing, and deployment pipelines.
